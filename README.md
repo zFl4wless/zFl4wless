@@ -9,27 +9,27 @@ Wondering what I’ve been up to lately?
 #### See what I’m working on right now
 
 
-- [Simplarix/dropwatch](https://github.com/Simplarix/dropwatch) - Self-hosted domain watcher with RDAP checks, SQLite history, Discord/email alerts, and a terminal dashboard. (1 day ago)
-- [zFl4wless/ngx-esy-jsonapi](https://github.com/zFl4wless/ngx-esy-jsonapi) - A lightweight Angular v20&#43; adapter for JSON API (1 day ago)
-- [imdhemy/appstore-iap](https://github.com/imdhemy/appstore-iap) - PHP App store In-App Purchase implementaiton. (2 days ago)
-- [zFl4wless/sc2am](https://github.com/zFl4wless/sc2am) - Bring eligible SoundCloud tracks into your existing Apple Music playlists on Mac. Import tagged MP3s locally; use Apple&#39;s sync features for iPhone listening. (4 days ago)
+- [zFl4wless/advent-of-code](https://github.com/zFl4wless/advent-of-code) - My Advent of Code solutions across the years, exploring different programming languages and problem-solving techniques. (1 day ago)
+- [zFl4wless/ngx-esy-jsonapi](https://github.com/zFl4wless/ngx-esy-jsonapi) - A lightweight Angular v20&#43; adapter for JSON API (2 days ago)
+- [Simplarix/dropwatch](https://github.com/Simplarix/dropwatch) - Self-hosted domain watcher with RDAP checks, SQLite history, Discord/email alerts, and a terminal dashboard. (2 days ago)
+- [imdhemy/appstore-iap](https://github.com/imdhemy/appstore-iap) - PHP App store In-App Purchase implementaiton. (3 days ago)
+- [zFl4wless/sc2am](https://github.com/zFl4wless/sc2am) - Bring eligible SoundCloud tracks into your existing Apple Music playlists on Mac. Import tagged MP3s locally; use Apple&#39;s sync features for iPhone listening. (5 days ago)
 - [Simplarix/dokploy-actions-runner](https://github.com/Simplarix/dokploy-actions-runner) - Community-maintained Dokploy template for self-hosted GitHub Actions runners, with non-root defaults and validated configuration. (1 week ago)
 - [Dokploy/templates](https://github.com/Dokploy/templates) - All the open source templates integrated to dokploy 🚀 (2 weeks ago)
 - [onlyreadai/onlyread](https://github.com/onlyreadai/onlyread) - Make AI browser agents read-only: a Chrome extension that refuses writes (send, post, edit, delete) before they leave the browser. (3 weeks ago)
 - [sveltejs/ai-tools](https://github.com/sveltejs/ai-tools) - The official svelte MCP for all your agentic needs. (1 month ago)
-- [8f4e/8f4e](https://github.com/8f4e/8f4e) - 8f4e is an experimental stack-oriented programming language with a spatial live code editor (1 month ago)
 
 ---
 
 #### Check out the latest releases I’ve helped with
 
 
-- [shopware/shopware](https://github.com/shopware/shopware) ([v6.6.10.33](https://github.com/shopware/shopware/releases/tag/v6.6.10.33), 1 day ago) - Shopware 6 is an open commerce platform based on Symfony Framework and Vue and supported by a worldwide community and more than 3.100 community extensions
-- [Simplarix/dropwatch](https://github.com/Simplarix/dropwatch) ([v0.1.18](https://github.com/Simplarix/dropwatch/releases/tag/v0.1.18), 1 day ago) - Self-hosted domain watcher with RDAP checks, SQLite history, Discord/email alerts, and a terminal dashboard.
-- [onlyreadai/onlyread](https://github.com/onlyreadai/onlyread) ([main-latest](https://github.com/onlyreadai/onlyread/releases/tag/main-latest), 1 day ago) - Make AI browser agents read-only: a Chrome extension that refuses writes (send, post, edit, delete) before they leave the browser.
-- [zFl4wless/sc2am](https://github.com/zFl4wless/sc2am) ([v2.2.0](https://github.com/zFl4wless/sc2am/releases/tag/v2.2.0), 4 days ago) - Bring eligible SoundCloud tracks into your existing Apple Music playlists on Mac. Import tagged MP3s locally; use Apple&#39;s sync features for iPhone listening.
+- [shopware/shopware](https://github.com/shopware/shopware) ([v6.6.10.33](https://github.com/shopware/shopware/releases/tag/v6.6.10.33), 2 days ago) - Shopware 6 is an open commerce platform based on Symfony Framework and Vue and supported by a worldwide community and more than 3.100 community extensions
+- [Simplarix/dropwatch](https://github.com/Simplarix/dropwatch) ([v0.1.18](https://github.com/Simplarix/dropwatch/releases/tag/v0.1.18), 2 days ago) - Self-hosted domain watcher with RDAP checks, SQLite history, Discord/email alerts, and a terminal dashboard.
+- [onlyreadai/onlyread](https://github.com/onlyreadai/onlyread) ([main-latest](https://github.com/onlyreadai/onlyread/releases/tag/main-latest), 2 days ago) - Make AI browser agents read-only: a Chrome extension that refuses writes (send, post, edit, delete) before they leave the browser.
+- [zFl4wless/sc2am](https://github.com/zFl4wless/sc2am) ([v2.2.0](https://github.com/zFl4wless/sc2am/releases/tag/v2.2.0), 5 days ago) - Bring eligible SoundCloud tracks into your existing Apple Music playlists on Mac. Import tagged MP3s locally; use Apple&#39;s sync features for iPhone listening.
 - [Simplarix/dokploy-actions-runner](https://github.com/Simplarix/dokploy-actions-runner) ([v0.3.2](https://github.com/Simplarix/dokploy-actions-runner/releases/tag/v0.3.2), 1 week ago) - Community-maintained Dokploy template for self-hosted GitHub Actions runners, with non-root defaults and validated configuration.
 - [sveltejs/ai-tools](https://github.com/sveltejs/ai-tools) ([@sveltejs/mcp@0.1.31](https://github.com/sveltejs/ai-tools/releases/tag/%40sveltejs/mcp%400.1.31), 3 weeks ago) - The official svelte MCP for all your agentic needs.
-- [zFl4wless/ngx-esy-jsonapi](https://github.com/zFl4wless/ngx-esy-jsonapi) ([v22.0.4](https://github.com/zFl4wless/ngx-esy-jsonapi/releases/tag/v22.0.4), 4 weeks ago) - A lightweight Angular v20&#43; adapter for JSON API
+- [zFl4wless/ngx-esy-jsonapi](https://github.com/zFl4wless/ngx-esy-jsonapi) ([v22.0.4](https://github.com/zFl4wless/ngx-esy-jsonapi/releases/tag/v22.0.4), 1 month ago) - A lightweight Angular v20&#43; adapter for JSON API
 - [imdhemy/appstore-iap](https://github.com/imdhemy/appstore-iap) ([1.11.0](https://github.com/imdhemy/appstore-iap/releases/tag/1.11.0), 1 month ago) - PHP App store In-App Purchase implementaiton.
 - [zFl4wless/PixelFleet](https://github.com/zFl4wless/PixelFleet) ([v1.0.1](https://github.com/zFl4wless/PixelFleet/releases/tag/v1.0.1), 1 month ago) - 8-bit real-time multiplayer Battleship for the browser.
