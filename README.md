@@ -9,10 +9,10 @@ Wondering what I’ve been up to lately?
 #### See what I’m working on right now
 
 
-- [zFl4wless/advent-of-code](https://github.com/zFl4wless/advent-of-code) - My Advent of Code solutions across the years, exploring different programming languages and problem-solving techniques. (4 days ago)
-- [zFl4wless/ngx-esy-jsonapi](https://github.com/zFl4wless/ngx-esy-jsonapi) - A lightweight Angular v20&#43; adapter for JSON API (1 week ago)
+- [zFl4wless/ngx-esy-jsonapi](https://github.com/zFl4wless/ngx-esy-jsonapi) - A lightweight Angular v20&#43; adapter for JSON API (1 day ago)
+- [Simplarix/dropwatch](https://github.com/Simplarix/dropwatch) - Self-hosted domain watcher with RDAP checks, SQLite history, Discord/email alerts, and a terminal dashboard. (1 day ago)
+- [zFl4wless/advent-of-code](https://github.com/zFl4wless/advent-of-code) - My Advent of Code solutions across the years, exploring different programming languages and problem-solving techniques. (5 days ago)
 - [Simplarix/dokploy-actions-runner](https://github.com/Simplarix/dokploy-actions-runner) - Community-maintained Dokploy template for self-hosted GitHub Actions runners, with non-root defaults and validated configuration. (1 week ago)
-- [Simplarix/dropwatch](https://github.com/Simplarix/dropwatch) - Self-hosted domain watcher with RDAP checks, SQLite history, Discord/email alerts, and a terminal dashboard. (1 week ago)
 - [Dokploy/templates](https://github.com/Dokploy/templates) - All the open source templates integrated to dokploy 🚀 (1 week ago)
 - [imdhemy/appstore-iap](https://github.com/imdhemy/appstore-iap) - PHP App store In-App Purchase implementaiton. (2 weeks ago)
 - [zFl4wless/sc2am](https://github.com/zFl4wless/sc2am) - Bring eligible SoundCloud tracks into your existing Apple Music playlists on Mac. Import tagged MP3s locally; use Apple&#39;s sync features for iPhone listening. (2 weeks ago)
@@ -24,9 +24,9 @@ Wondering what I’ve been up to lately?
 #### Check out the latest releases I’ve helped with
 
 
-- [onlyreadai/onlyread](https://github.com/onlyreadai/onlyread) ([main-latest](https://github.com/onlyreadai/onlyread/releases/tag/main-latest), 1 day ago) - Make AI browser agents read-only: a Chrome extension that refuses writes (send, post, edit, delete) before they leave the browser.
-- [shopware/shopware](https://github.com/shopware/shopware) ([v6.6.10.34](https://github.com/shopware/shopware/releases/tag/v6.6.10.34), 6 days ago) - Shopware 6 is an open commerce platform based on Symfony Framework and Vue and supported by a worldwide community and more than 3.100 community extensions
-- [Simplarix/dropwatch](https://github.com/Simplarix/dropwatch) ([v0.1.19](https://github.com/Simplarix/dropwatch/releases/tag/v0.1.19), 1 week ago) - Self-hosted domain watcher with RDAP checks, SQLite history, Discord/email alerts, and a terminal dashboard.
+- [Simplarix/dropwatch](https://github.com/Simplarix/dropwatch) ([v0.1.20](https://github.com/Simplarix/dropwatch/releases/tag/v0.1.20), 1 day ago) - Self-hosted domain watcher with RDAP checks, SQLite history, Discord/email alerts, and a terminal dashboard.
+- [onlyreadai/onlyread](https://github.com/onlyreadai/onlyread) ([main-latest](https://github.com/onlyreadai/onlyread/releases/tag/main-latest), 2 days ago) - Make AI browser agents read-only: a Chrome extension that refuses writes (send, post, edit, delete) before they leave the browser.
+- [shopware/shopware](https://github.com/shopware/shopware) ([v6.6.10.34](https://github.com/shopware/shopware/releases/tag/v6.6.10.34), 1 week ago) - Shopware 6 is an open commerce platform based on Symfony Framework and Vue and supported by a worldwide community and more than 3.100 community extensions
 - [zFl4wless/ngx-esy-jsonapi](https://github.com/zFl4wless/ngx-esy-jsonapi) ([v22.0.5](https://github.com/zFl4wless/ngx-esy-jsonapi/releases/tag/v22.0.5), 1 week ago) - A lightweight Angular v20&#43; adapter for JSON API
 - [imdhemy/appstore-iap](https://github.com/imdhemy/appstore-iap) ([1.12.0](https://github.com/imdhemy/appstore-iap/releases/tag/1.12.0), 1 week ago) - PHP App store In-App Purchase implementaiton.
 - [zFl4wless/sc2am](https://github.com/zFl4wless/sc2am) ([v2.2.0](https://github.com/zFl4wless/sc2am/releases/tag/v2.2.0), 2 weeks ago) - Bring eligible SoundCloud tracks into your existing Apple Music playlists on Mac. Import tagged MP3s locally; use Apple&#39;s sync features for iPhone listening.
