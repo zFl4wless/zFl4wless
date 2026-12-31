@@ -9,10 +9,10 @@ Wondering what I’ve been up to lately?
 #### See what I’m working on right now
 
 
-- [Simplarix/dokploy-actions-runner](https://github.com/Simplarix/dokploy-actions-runner) - Community-maintained Dokploy template for self-hosted GitHub Actions runners, with non-root defaults and validated configuration. (4 days ago)
+- [Simplarix/dokploy-actions-runner](https://github.com/Simplarix/dokploy-actions-runner) - Community-maintained Dokploy template for self-hosted GitHub Actions runners, with non-root defaults and validated configuration. (5 days ago)
 - [zFl4wless/ngx-esy-jsonapi](https://github.com/zFl4wless/ngx-esy-jsonapi) - A lightweight Angular v20&#43; adapter for JSON API (1 week ago)
 - [Simplarix/dropwatch](https://github.com/Simplarix/dropwatch) - Self-hosted domain watcher with RDAP checks, SQLite history, Discord/email alerts, and a terminal dashboard. (1 week ago)
-- [zFl4wless/advent-of-code](https://github.com/zFl4wless/advent-of-code) - My Advent of Code solutions across the years, exploring different programming languages and problem-solving techniques. (1 week ago)
+- [zFl4wless/advent-of-code](https://github.com/zFl4wless/advent-of-code) - My Advent of Code solutions across the years, exploring different programming languages and problem-solving techniques. (2 weeks ago)
 - [Dokploy/templates](https://github.com/Dokploy/templates) - All the open source templates integrated to dokploy 🚀 (2 weeks ago)
 - [imdhemy/appstore-iap](https://github.com/imdhemy/appstore-iap) - PHP App store In-App Purchase implementaiton. (3 weeks ago)
 - [zFl4wless/sc2am](https://github.com/zFl4wless/sc2am) - Bring eligible SoundCloud tracks into your existing Apple Music playlists on Mac. Import tagged MP3s locally; use Apple&#39;s sync features for iPhone listening. (3 weeks ago)
@@ -24,8 +24,8 @@ Wondering what I’ve been up to lately?
 #### Check out the latest releases I’ve helped with
 
 
-- [onlyreadai/onlyread](https://github.com/onlyreadai/onlyread) ([main-latest](https://github.com/onlyreadai/onlyread/releases/tag/main-latest), 1 day ago) - Make AI browser agents read-only: an open-source Chrome extension that refuses writes (send, post, edit, delete) before they leave the browser.
-- [Simplarix/dokploy-actions-runner](https://github.com/Simplarix/dokploy-actions-runner) ([v0.3.3](https://github.com/Simplarix/dokploy-actions-runner/releases/tag/v0.3.3), 4 days ago) - Community-maintained Dokploy template for self-hosted GitHub Actions runners, with non-root defaults and validated configuration.
+- [onlyreadai/onlyread](https://github.com/onlyreadai/onlyread) ([main-latest](https://github.com/onlyreadai/onlyread/releases/tag/main-latest), today) - Make AI browser agents read-only: an open-source Chrome extension that refuses writes (send, post, edit, delete) before they leave the browser.
+- [Simplarix/dokploy-actions-runner](https://github.com/Simplarix/dokploy-actions-runner) ([v0.3.3](https://github.com/Simplarix/dokploy-actions-runner/releases/tag/v0.3.3), 5 days ago) - Community-maintained Dokploy template for self-hosted GitHub Actions runners, with non-root defaults and validated configuration.
 - [Simplarix/dropwatch](https://github.com/Simplarix/dropwatch) ([v0.1.20](https://github.com/Simplarix/dropwatch/releases/tag/v0.1.20), 1 week ago) - Self-hosted domain watcher with RDAP checks, SQLite history, Discord/email alerts, and a terminal dashboard.
 - [shopware/shopware](https://github.com/shopware/shopware) ([v6.6.10.34](https://github.com/shopware/shopware/releases/tag/v6.6.10.34), 2 weeks ago) - Shopware 6 is an open commerce platform based on Symfony Framework and Vue and supported by a worldwide community and more than 3.100 community extensions
 - [zFl4wless/ngx-esy-jsonapi](https://github.com/zFl4wless/ngx-esy-jsonapi) ([v22.0.5](https://github.com/zFl4wless/ngx-esy-jsonapi/releases/tag/v22.0.5), 2 weeks ago) - A lightweight Angular v20&#43; adapter for JSON API
